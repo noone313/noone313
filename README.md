@@ -112,12 +112,14 @@ Arabic-first (RTL) · performance-obsessed · ship from idea to deployment
 
 </details>
 
-## 📊 GitHub Stats
+## 📊 At a Glance
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=noone313&show_icons=true&hide_border=true&bg_color=0D0D16&title_color=8B7CFF&icon_color=3EE0C6&text_color=A8A5C0&count_private=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noone313&layout=compact&hide_border=true&bg_color=0D0D16&title_color=8B7CFF&text_color=A8A5C0&langs_count=8" alt="Top languages" />
+![Public repositories](https://img.shields.io/badge/Public%20repositories-43-8B7CFF?style=for-the-badge&logo=github&logoColor=white)
+![Followers](https://img.shields.io/github/followers/noone313?style=for-the-badge&color=3EE0C6&labelColor=0D0D16)
+![Featured projects](https://img.shields.io/badge/Featured%20projects-7-25D366?style=for-the-badge)
+![Platforms](https://img.shields.io/badge/Platforms-Windows%20%C2%B7%20Android%20%C2%B7%20Web-A8A5C0?style=for-the-badge)
 
 </div>
 
